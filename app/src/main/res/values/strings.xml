@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">iScreen Mirror</string>
+    <string name="host_label">IP de destino</string>
+    <string name="host_hint">ex: 192.168.1.77</string>
+    <string name="port_label">Porta</string>
+    <string name="port_hint">ex: 5050</string>
+    <string name="start_mirroring">Iniciar espelhamento</string>
+    <string name="stop_mirroring">Parar espelhamento</string>
+    <string name="permission_denied">Permissão de captura de tela negada.</string>
+    <string name="invalid_host_port">Informe um IP e porta válidos.</string>
+    <string name="notification_channel_name">Espelhamento de tela</string>
+    <string name="notification_title">iScreen Mirror ativo</string>
+    <string name="notification_text">Espelhando a tela pela rede</string>
+    <string name="notification_stop_action">Parar</string>
+    <string name="test_mode_notice">Modo atual: envio de teste via TCP cru (H.264 Annex-B). Ainda não é o protocolo real do aparelho — veja o README do projeto para ajudar a descobrir o protocolo oficial.</string>
+    <string name="default_host" translatable="false">192.168.1.77</string>
+    <string name="default_port" translatable="false">5050</string>
+</resources>
